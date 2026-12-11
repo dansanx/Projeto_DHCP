@@ -1,3 +1,6 @@
+# 20262014050024 – Damião Pedro Tomaz
+# 20262014050020 – Daniel Bruno Azevedo Santos
+
 def calcula_dv(digitos):
     soma = 0
     fator_inicial = len(digitos) + 1
