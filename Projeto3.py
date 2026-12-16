@@ -189,7 +189,6 @@ while True:
         _avancar_tempo_automatico()
     elif escolha == '2':
         cpf = input("Digite o CPF: ")
-        cpf = ''.join(filter(str.isdigit, cpf))
         try:
             resultado = obter_ip(cpf)
             if resultado:
@@ -200,7 +199,6 @@ while True:
         _avancar_tempo_automatico()
     elif escolha == '3':
         cpf = input("Digite o CPF: ")
-        cpf = ''.join(filter(str.isdigit, cpf)) # Remove todos os caracteres não numéricos do CPF, garantindo que apenas os dígitos permaneçam.
         try:
             _valida_cpf(cpf)
         except ValueError as erro:
@@ -222,7 +220,6 @@ while True:
         _avancar_tempo_automatico()
     elif escolha == '4':
         cpf = input("Digite o CPF: ")
-        cpf = ''.join(filter(str.isdigit, cpf))
         try:
             _valida_cpf(cpf)
         except ValueError as erro:
@@ -244,7 +241,6 @@ while True:
         _avancar_tempo_automatico()
     elif escolha == '5':
         cpf = input("Digite o CPF: ")
-        cpf = ''.join(filter(str.isdigit, cpf))
         try:
             _valida_cpf(cpf)
         except ValueError as erro:
